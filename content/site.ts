@@ -100,6 +100,12 @@ export const site: SiteConfig = {
   ],
   achievements: [
     {
+      title: "ICIPCN 2027 Research Paper Acceptance",
+      organization: "ICIPCN, International Conference on Image Processing and Capsule Networks",
+      period: "2027",
+      certificate: "/images/icipcn.png",
+    },
+    {
       title: "AI in Language Research International Conference 2026 Atendee",
       organization: "De La Salle University • University of San Carlos • University of Cebu",
       period: "2026",
