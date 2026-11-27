@@ -48,8 +48,9 @@ export type SiteConfig = {
   /** Home hero: small line below the name, beside the timezone. */
   location: string;
   timezone: string;
-  tagline: string;
   description: string;
+  /** Home hero: rest of the description, shown by the "More about me" toggle. */
+  descriptionMore: string;
   email: string;
   /** Hero "Resume" button: PDF path in public/. */
   resume: string;
@@ -68,8 +69,8 @@ export const site: SiteConfig = {
   availability: "Open to internships & junior roles",
   location: "Cebu City, PHL",
   timezone: "GMT+8",
-  tagline: "Engineering digital [experiences] from [screen] to [foundation.]",
-  description: "I am a 21 year old software developer [studying at the University of San Carlos], specializing in [frontend development] while learning full-stack development. I daily drive [Linux] for system efficiency and workflow customization, and I am also familiar in [core system administration] and [terminal operations].",
+  description: "I am a 21 year old [software developer] based in the [Philippines] and is currently studying at the [University of San Carlos], specializing in [frontend development] while learning full-stack development.",
+  descriptionMore: "I daily drive [Linux] for system efficiency and workflow customization, and I am also familiar in [core system administration] and [terminal operations].",
   email: "angjames2812@gmail.com",
   resume: "/resume.pdf",
   socials: [
@@ -78,9 +79,9 @@ export const site: SiteConfig = {
     { platform: "facebook", label: "Facebook", href: "https://www.facebook.com/james.ang.33046/" },
   ],
   skillGroups: [
-    { title: "Languages", items: ["TypeScript", "Javascript", "C", "Python"] },
+    { title: "Languages", items: ["TypeScript", "Javascript", "C", "HTML5", "CSS3", "SQL"] },
     { title: "Libraries & Frameworks", items: ["React", "Next.js", "Tailwind CSS", "shadcn/ui", "Expo"] },
-    { title: "Backend & Infrastructure", items: ["Node.js", "Supabase", "PostgreSQL / SQL"] },
+    { title: "Backend & Infrastructure", items: ["Node.js", "Supabase", "MySQL"] },
     { title: "Environment & Tooling", items: ["Linux / Bash", "Git", "Github"] },
   ],
   education: [
@@ -89,7 +90,7 @@ export const site: SiteConfig = {
       degree: "BS Computer Science",
       location: "Talamban, Cebu City",
       period: "2024 – Present",
-      honors: ["Consistent Dean's Lister", "Relevant Coursework: Data Sructures & Algorithms, Algorithms & Complexity, Object-Oriented Programming, ",],
+      honors: ["Consistent Dean's Lister", "Relevant Coursework: Data Structures & Algorithms, Algorithms & Complexity, Object-Oriented Programming, ",],
     },
     {
       school: "Cathedral School of La Naval",
